@@ -1,6 +1,6 @@
 # FP_Snake
 
-The original Nokia 105 Snake running on a **Nokia 215 4G** — a $30 feature phone with a Unisoc UMS9117 SoC (Cortex-A7, 64 MB RAM, 240×320 screen).
+The original Nokia 105 Snake running on a **Nokia 215 4G**.
 
 An emulator for the NAI platform (Infineon C166 CPU) ported to bare-metal ARM using the [FPDoom](https://github.com/ilyakurdyukov/fpdoom) runtime. It runs the **original game binary** extracted from a Nokia 105 firmware — the same code that ran on the original phone.
 
@@ -53,27 +53,6 @@ NDK=/path/to/ndk/toolchains/llvm/prebuilt/windows-x86_64 sh build.sh
 
 This downloads FPDoom, copies the emulator code into its tree, and builds `nai.bin` for the phone and `nai_test` for PC testing. See `src/README.md` for details.
 
-## Repo structure
-
-```
-FP_Snake/
-├── README.md           This file
-├── nai.bin             Phone binary (bare-metal ARM, 55 KB)
-├── run_snake.bat       Boot script (Windows)
-├── workdir/            Runtime files (keymaps; place snake_niff.bin here)
-├── src/                Emulator source code
-│   ├── c166.c/h        C166 CPU emulator
-│   ├── nai.c/h         NAI environment (HLE)
-│   ├── ui.c/h          Full-screen menu and display scaling
-│   ├── main_fp.c       Phone platform glue
-│   ├── main_pc.c       PC testing (saves frames as images)
-│   └── build.sh        Build script
-├── spd_dump.exe        USB loader tool
-├── t117_fdl1.bin       First-stage loader
-├── libc_server.exe     USB file server
-└── libusb-1.0.dll      USB library
-```
-
 ## Credits
 
 - [FPDoom](https://github.com/ilyakurdyukov/fpdoom) by Ilya Kurdyukov — bare-metal runtime for feature phones (Unlicense)
@@ -82,6 +61,6 @@ FP_Snake/
 
 ## License
 
-Emulator source code: Unlicense (public domain).
+Emulator source code: GPL-3.0.
 FPDoom runtime and loader tools: Unlicense (public domain).
 The game binary (`snake_niff.bin`) is **not included** — it must be extracted from a Nokia 105 firmware.

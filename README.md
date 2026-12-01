@@ -2,6 +2,8 @@
 
 The original Nokia 105 Snake running on a **Nokia 215 4G**.
 
+> This project is for fun only.
+
 <p align="center">
   <img src="phone-snake.png" alt="Nokia 105 Snake on Nokia 215 4G" height="400">
 </p>

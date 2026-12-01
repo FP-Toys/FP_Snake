@@ -2,6 +2,10 @@
 
 The original Nokia 105 Snake running on a **Nokia 215 4G**.
 
+<p align="center">
+  <img src="phone-snake.png" alt="Nokia 105 Snake on Nokia 215 4G" height="400">
+</p>
+
 An emulator for the NAI platform (Infineon C166 CPU) ported to bare-metal ARM using the [FPDoom](https://github.com/ilyakurdyukov/fpdoom) runtime. It runs the **original game binary** extracted from a Nokia 105 firmware — the same code that ran on the original phone.
 
 ## How it works
